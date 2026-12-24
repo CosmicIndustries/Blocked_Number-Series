@@ -304,3 +304,9 @@ Here's an example of how to structure this data in JSON format, extending the pr
 ## License
 
 [Unlicense](LICENSE) — public domain.
+
+---
+
+## NumberBlock Android app
+
+`android/` holds NumberBlock, the call screening app that syncs `blocked_numbers.json` and `nanp_area_codes.json` from this repo. It can block unknown callers from outside your area codes or state, while contacts, an allow list and emergency numbers always ring. See `android/README.md`.

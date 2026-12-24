@@ -1,0 +1,1861 @@
+{
+ "_meta": {
+  "generated_by": "scripts/gen_area_codes.py",
+  "note": "region is a US state/territory or Canadian province code; for other NANP countries it is the ISO country code; null means non-geographic (toll-free, personal, etc.)",
+  "source": "libphonenumber geocoding data via the phonenumbers Python package 9.0.46"
+ },
+ "area_codes": {
+  "201": {
+   "country": "US",
+   "region": "NJ"
+  },
+  "202": {
+   "country": "US",
+   "region": "DC"
+  },
+  "203": {
+   "country": "US",
+   "region": "CT"
+  },
+  "204": {
+   "country": "CA",
+   "region": "MB"
+  },
+  "205": {
+   "country": "US",
+   "region": "AL"
+  },
+  "206": {
+   "country": "US",
+   "region": "WA"
+  },
+  "207": {
+   "country": "US",
+   "region": "ME"
+  },
+  "208": {
+   "country": "US",
+   "region": "ID"
+  },
+  "209": {
+   "country": "US",
+   "region": "CA"
+  },
+  "210": {
+   "country": "US",
+   "region": "TX"
+  },
+  "212": {
+   "country": "US",
+   "region": "NY"
+  },
+  "213": {
+   "country": "US",
+   "region": "CA"
+  },
+  "214": {
+   "country": "US",
+   "region": "TX"
+  },
+  "215": {
+   "country": "US",
+   "region": "PA"
+  },
+  "216": {
+   "country": "US",
+   "region": "OH"
+  },
+  "217": {
+   "country": "US",
+   "region": "IL"
+  },
+  "218": {
+   "country": "US",
+   "region": "MN"
+  },
+  "219": {
+   "country": "US",
+   "region": "IN"
+  },
+  "220": {
+   "country": "US",
+   "region": "OH"
+  },
+  "223": {
+   "country": "US",
+   "region": "PA"
+  },
+  "224": {
+   "country": "US",
+   "region": "IL"
+  },
+  "225": {
+   "country": "US",
+   "region": "LA"
+  },
+  "226": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "227": {
+   "country": "US",
+   "region": "MD"
+  },
+  "228": {
+   "country": "US",
+   "region": "MS"
+  },
+  "229": {
+   "country": "US",
+   "region": "GA"
+  },
+  "231": {
+   "country": "US",
+   "region": "MI"
+  },
+  "234": {
+   "country": "US",
+   "region": "OH"
+  },
+  "235": {
+   "country": "US",
+   "region": "MO"
+  },
+  "236": {
+   "country": "CA",
+   "region": "BC"
+  },
+  "239": {
+   "country": "US",
+   "region": "FL"
+  },
+  "240": {
+   "country": "US",
+   "region": "MD"
+  },
+  "242": {
+   "country": "BS",
+   "region": "BS"
+  },
+  "246": {
+   "country": "BB",
+   "region": "BB"
+  },
+  "248": {
+   "country": "US",
+   "region": "MI"
+  },
+  "249": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "250": {
+   "country": "CA",
+   "region": "BC"
+  },
+  "251": {
+   "country": "US",
+   "region": "AL"
+  },
+  "252": {
+   "country": "US",
+   "region": "NC"
+  },
+  "253": {
+   "country": "US",
+   "region": "WA"
+  },
+  "254": {
+   "country": "US",
+   "region": "TX"
+  },
+  "256": {
+   "country": "US",
+   "region": "AL"
+  },
+  "257": {
+   "country": "CA",
+   "region": "BC"
+  },
+  "260": {
+   "country": "US",
+   "region": "IN"
+  },
+  "262": {
+   "country": "US",
+   "region": "WI"
+  },
+  "263": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "267": {
+   "country": "US",
+   "region": "PA"
+  },
+  "268": {
+   "country": "AG",
+   "region": "AG"
+  },
+  "269": {
+   "country": "US",
+   "region": "MI"
+  },
+  "270": {
+   "country": "US",
+   "region": "KY"
+  },
+  "272": {
+   "country": "US",
+   "region": "PA"
+  },
+  "273": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "274": {
+   "country": "US",
+   "region": "WI"
+  },
+  "276": {
+   "country": "US",
+   "region": "VA"
+  },
+  "279": {
+   "country": "US",
+   "region": "CA"
+  },
+  "281": {
+   "country": "US",
+   "region": "TX"
+  },
+  "283": {
+   "country": "US",
+   "region": "OH"
+  },
+  "284": {
+   "country": "VG",
+   "region": "VG"
+  },
+  "289": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "301": {
+   "country": "US",
+   "region": "MD"
+  },
+  "302": {
+   "country": "US",
+   "region": "DE"
+  },
+  "303": {
+   "country": "US",
+   "region": "CO"
+  },
+  "304": {
+   "country": "US",
+   "region": "WV"
+  },
+  "305": {
+   "country": "US",
+   "region": "FL"
+  },
+  "306": {
+   "country": "CA",
+   "region": "SK"
+  },
+  "307": {
+   "country": "US",
+   "region": "WY"
+  },
+  "308": {
+   "country": "US",
+   "region": "NE"
+  },
+  "309": {
+   "country": "US",
+   "region": "IL"
+  },
+  "310": {
+   "country": "US",
+   "region": "CA"
+  },
+  "312": {
+   "country": "US",
+   "region": "IL"
+  },
+  "313": {
+   "country": "US",
+   "region": "MI"
+  },
+  "314": {
+   "country": "US",
+   "region": "MO"
+  },
+  "315": {
+   "country": "US",
+   "region": "NY"
+  },
+  "316": {
+   "country": "US",
+   "region": "KS"
+  },
+  "317": {
+   "country": "US",
+   "region": "IN"
+  },
+  "318": {
+   "country": "US",
+   "region": "LA"
+  },
+  "319": {
+   "country": "US",
+   "region": "IA"
+  },
+  "320": {
+   "country": "US",
+   "region": "MN"
+  },
+  "321": {
+   "country": "US",
+   "region": "FL"
+  },
+  "323": {
+   "country": "US",
+   "region": "CA"
+  },
+  "324": {
+   "country": "US",
+   "region": "FL"
+  },
+  "325": {
+   "country": "US",
+   "region": "TX"
+  },
+  "326": {
+   "country": "US",
+   "region": "OH"
+  },
+  "327": {
+   "country": "US",
+   "region": "AR"
+  },
+  "329": {
+   "country": "US",
+   "region": "NY"
+  },
+  "330": {
+   "country": "US",
+   "region": "OH"
+  },
+  "331": {
+   "country": "US",
+   "region": "IL"
+  },
+  "332": {
+   "country": "US",
+   "region": "NY"
+  },
+  "334": {
+   "country": "US",
+   "region": "AL"
+  },
+  "336": {
+   "country": "US",
+   "region": "NC"
+  },
+  "337": {
+   "country": "US",
+   "region": "LA"
+  },
+  "339": {
+   "country": "US",
+   "region": "MA"
+  },
+  "340": {
+   "country": "VI",
+   "region": "VI"
+  },
+  "341": {
+   "country": "US",
+   "region": "CA"
+  },
+  "343": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "346": {
+   "country": "US",
+   "region": "TX"
+  },
+  "347": {
+   "country": "US",
+   "region": "NY"
+  },
+  "350": {
+   "country": "US",
+   "region": "CA"
+  },
+  "351": {
+   "country": "US",
+   "region": "MA"
+  },
+  "352": {
+   "country": "US",
+   "region": "FL"
+  },
+  "353": {
+   "country": "US",
+   "region": "WI"
+  },
+  "354": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "360": {
+   "country": "US",
+   "region": "WA"
+  },
+  "361": {
+   "country": "US",
+   "region": "TX"
+  },
+  "363": {
+   "country": "US",
+   "region": "NY"
+  },
+  "364": {
+   "country": "US",
+   "region": "KY"
+  },
+  "365": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "367": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "368": {
+   "country": "CA",
+   "region": "AB"
+  },
+  "369": {
+   "country": "US",
+   "region": "CA"
+  },
+  "380": {
+   "country": "US",
+   "region": "OH"
+  },
+  "382": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "385": {
+   "country": "US",
+   "region": "UT"
+  },
+  "386": {
+   "country": "US",
+   "region": "FL"
+  },
+  "401": {
+   "country": "US",
+   "region": "RI"
+  },
+  "402": {
+   "country": "US",
+   "region": "NE"
+  },
+  "403": {
+   "country": "CA",
+   "region": "AB"
+  },
+  "404": {
+   "country": "US",
+   "region": "GA"
+  },
+  "405": {
+   "country": "US",
+   "region": "OK"
+  },
+  "406": {
+   "country": "US",
+   "region": "MT"
+  },
+  "407": {
+   "country": "US",
+   "region": "FL"
+  },
+  "408": {
+   "country": "US",
+   "region": "CA"
+  },
+  "409": {
+   "country": "US",
+   "region": "TX"
+  },
+  "410": {
+   "country": "US",
+   "region": "MD"
+  },
+  "412": {
+   "country": "US",
+   "region": "PA"
+  },
+  "413": {
+   "country": "US",
+   "region": "MA"
+  },
+  "414": {
+   "country": "US",
+   "region": "WI"
+  },
+  "415": {
+   "country": "US",
+   "region": "CA"
+  },
+  "416": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "417": {
+   "country": "US",
+   "region": "MO"
+  },
+  "418": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "419": {
+   "country": "US",
+   "region": "OH"
+  },
+  "423": {
+   "country": "US",
+   "region": "TN"
+  },
+  "424": {
+   "country": "US",
+   "region": "CA"
+  },
+  "425": {
+   "country": "US",
+   "region": "WA"
+  },
+  "428": {
+   "country": "CA",
+   "region": "NB"
+  },
+  "430": {
+   "country": "US",
+   "region": "TX"
+  },
+  "431": {
+   "country": "CA",
+   "region": "MB"
+  },
+  "432": {
+   "country": "US",
+   "region": "TX"
+  },
+  "434": {
+   "country": "US",
+   "region": "VA"
+  },
+  "435": {
+   "country": "US",
+   "region": "UT"
+  },
+  "437": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "438": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "440": {
+   "country": "US",
+   "region": "OH"
+  },
+  "441": {
+   "country": "BM",
+   "region": "BM"
+  },
+  "442": {
+   "country": "US",
+   "region": "CA"
+  },
+  "443": {
+   "country": "US",
+   "region": "MD"
+  },
+  "445": {
+   "country": "US",
+   "region": "PA"
+  },
+  "447": {
+   "country": "US",
+   "region": "IL"
+  },
+  "448": {
+   "country": "US",
+   "region": "FL"
+  },
+  "450": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "458": {
+   "country": "US",
+   "region": "OR"
+  },
+  "463": {
+   "country": "US",
+   "region": "IN"
+  },
+  "464": {
+   "country": "US",
+   "region": "IL"
+  },
+  "468": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "469": {
+   "country": "US",
+   "region": "TX"
+  },
+  "470": {
+   "country": "US",
+   "region": "GA"
+  },
+  "472": {
+   "country": "US",
+   "region": "NC"
+  },
+  "473": {
+   "country": "GD",
+   "region": "GD"
+  },
+  "474": {
+   "country": "CA",
+   "region": "SK"
+  },
+  "475": {
+   "country": "US",
+   "region": "CT"
+  },
+  "478": {
+   "country": "US",
+   "region": "GA"
+  },
+  "479": {
+   "country": "US",
+   "region": "AR"
+  },
+  "480": {
+   "country": "US",
+   "region": "AZ"
+  },
+  "484": {
+   "country": "US",
+   "region": "PA"
+  },
+  "500": {
+   "country": "US",
+   "region": null
+  },
+  "501": {
+   "country": "US",
+   "region": "AR"
+  },
+  "502": {
+   "country": "US",
+   "region": "KY"
+  },
+  "503": {
+   "country": "US",
+   "region": "OR"
+  },
+  "504": {
+   "country": "US",
+   "region": "LA"
+  },
+  "505": {
+   "country": "US",
+   "region": "NM"
+  },
+  "506": {
+   "country": "CA",
+   "region": "NB"
+  },
+  "507": {
+   "country": "US",
+   "region": "MN"
+  },
+  "508": {
+   "country": "US",
+   "region": "MA"
+  },
+  "509": {
+   "country": "US",
+   "region": "WA"
+  },
+  "510": {
+   "country": "US",
+   "region": "CA"
+  },
+  "512": {
+   "country": "US",
+   "region": "TX"
+  },
+  "513": {
+   "country": "US",
+   "region": "OH"
+  },
+  "514": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "515": {
+   "country": "US",
+   "region": "IA"
+  },
+  "516": {
+   "country": "US",
+   "region": "NY"
+  },
+  "517": {
+   "country": "US",
+   "region": "MI"
+  },
+  "518": {
+   "country": "US",
+   "region": "NY"
+  },
+  "519": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "520": {
+   "country": "US",
+   "region": "AZ"
+  },
+  "521": {
+   "country": "US",
+   "region": null
+  },
+  "522": {
+   "country": "US",
+   "region": null
+  },
+  "523": {
+   "country": "US",
+   "region": null
+  },
+  "524": {
+   "country": "US",
+   "region": null
+  },
+  "525": {
+   "country": "US",
+   "region": null
+  },
+  "526": {
+   "country": "US",
+   "region": null
+  },
+  "527": {
+   "country": "US",
+   "region": null
+  },
+  "528": {
+   "country": "US",
+   "region": null
+  },
+  "529": {
+   "country": "US",
+   "region": null
+  },
+  "530": {
+   "country": "US",
+   "region": "CA"
+  },
+  "531": {
+   "country": "US",
+   "region": "NE"
+  },
+  "532": {
+   "country": "US",
+   "region": null
+  },
+  "533": {
+   "country": "US",
+   "region": null
+  },
+  "534": {
+   "country": "US",
+   "region": "WI"
+  },
+  "539": {
+   "country": "US",
+   "region": "OK"
+  },
+  "540": {
+   "country": "US",
+   "region": "VA"
+  },
+  "541": {
+   "country": "US",
+   "region": "OR"
+  },
+  "544": {
+   "country": "US",
+   "region": null
+  },
+  "548": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "551": {
+   "country": "US",
+   "region": "NJ"
+  },
+  "557": {
+   "country": "US",
+   "region": "MO"
+  },
+  "559": {
+   "country": "US",
+   "region": "CA"
+  },
+  "561": {
+   "country": "US",
+   "region": "FL"
+  },
+  "562": {
+   "country": "US",
+   "region": "CA"
+  },
+  "563": {
+   "country": "US",
+   "region": "IA"
+  },
+  "564": {
+   "country": "US",
+   "region": "WA"
+  },
+  "566": {
+   "country": "US",
+   "region": null
+  },
+  "567": {
+   "country": "US",
+   "region": "OH"
+  },
+  "570": {
+   "country": "US",
+   "region": "PA"
+  },
+  "571": {
+   "country": "US",
+   "region": "VA"
+  },
+  "572": {
+   "country": "US",
+   "region": "OK"
+  },
+  "573": {
+   "country": "US",
+   "region": "MO"
+  },
+  "574": {
+   "country": "US",
+   "region": "IN"
+  },
+  "575": {
+   "country": "US",
+   "region": "NM"
+  },
+  "577": {
+   "country": "US",
+   "region": null
+  },
+  "579": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "580": {
+   "country": "US",
+   "region": "OK"
+  },
+  "581": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "582": {
+   "country": "US",
+   "region": "PA"
+  },
+  "584": {
+   "country": "CA",
+   "region": "MB"
+  },
+  "585": {
+   "country": "US",
+   "region": "NY"
+  },
+  "586": {
+   "country": "US",
+   "region": "MI"
+  },
+  "587": {
+   "country": "CA",
+   "region": "AB"
+  },
+  "588": {
+   "country": "US",
+   "region": null
+  },
+  "600": {
+   "country": "CA",
+   "region": null
+  },
+  "601": {
+   "country": "US",
+   "region": "MS"
+  },
+  "602": {
+   "country": "US",
+   "region": "AZ"
+  },
+  "603": {
+   "country": "US",
+   "region": "NH"
+  },
+  "604": {
+   "country": "CA",
+   "region": "BC"
+  },
+  "605": {
+   "country": "US",
+   "region": "SD"
+  },
+  "606": {
+   "country": "US",
+   "region": "KY"
+  },
+  "607": {
+   "country": "US",
+   "region": "NY"
+  },
+  "608": {
+   "country": "US",
+   "region": "WI"
+  },
+  "609": {
+   "country": "US",
+   "region": "NJ"
+  },
+  "610": {
+   "country": "US",
+   "region": "PA"
+  },
+  "612": {
+   "country": "US",
+   "region": "MN"
+  },
+  "613": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "614": {
+   "country": "US",
+   "region": "OH"
+  },
+  "615": {
+   "country": "US",
+   "region": "TN"
+  },
+  "616": {
+   "country": "US",
+   "region": "MI"
+  },
+  "617": {
+   "country": "US",
+   "region": "MA"
+  },
+  "618": {
+   "country": "US",
+   "region": "IL"
+  },
+  "619": {
+   "country": "US",
+   "region": "CA"
+  },
+  "620": {
+   "country": "US",
+   "region": "KS"
+  },
+  "622": {
+   "country": "CA",
+   "region": null
+  },
+  "623": {
+   "country": "US",
+   "region": "AZ"
+  },
+  "626": {
+   "country": "US",
+   "region": "CA"
+  },
+  "628": {
+   "country": "US",
+   "region": "CA"
+  },
+  "629": {
+   "country": "US",
+   "region": "TN"
+  },
+  "630": {
+   "country": "US",
+   "region": "IL"
+  },
+  "631": {
+   "country": "US",
+   "region": "NY"
+  },
+  "633": {
+   "country": "CA",
+   "region": null
+  },
+  "636": {
+   "country": "US",
+   "region": "MO"
+  },
+  "639": {
+   "country": "CA",
+   "region": "SK"
+  },
+  "640": {
+   "country": "US",
+   "region": "NJ"
+  },
+  "641": {
+   "country": "US",
+   "region": "IA"
+  },
+  "645": {
+   "country": "US",
+   "region": "FL"
+  },
+  "646": {
+   "country": "US",
+   "region": "NY"
+  },
+  "647": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "649": {
+   "country": "TC",
+   "region": "TC"
+  },
+  "650": {
+   "country": "US",
+   "region": "CA"
+  },
+  "651": {
+   "country": "US",
+   "region": "MN"
+  },
+  "656": {
+   "country": "US",
+   "region": "FL"
+  },
+  "657": {
+   "country": "US",
+   "region": "CA"
+  },
+  "658": {
+   "country": "JM",
+   "region": "JM"
+  },
+  "659": {
+   "country": "US",
+   "region": "AL"
+  },
+  "660": {
+   "country": "US",
+   "region": "MO"
+  },
+  "661": {
+   "country": "US",
+   "region": "CA"
+  },
+  "662": {
+   "country": "US",
+   "region": "MS"
+  },
+  "667": {
+   "country": "US",
+   "region": "MD"
+  },
+  "669": {
+   "country": "US",
+   "region": "CA"
+  },
+  "670": {
+   "country": "MP",
+   "region": "MP"
+  },
+  "671": {
+   "country": "GU",
+   "region": "GU"
+  },
+  "672": {
+   "country": "CA",
+   "region": "BC"
+  },
+  "678": {
+   "country": "US",
+   "region": "GA"
+  },
+  "680": {
+   "country": "US",
+   "region": "NY"
+  },
+  "681": {
+   "country": "US",
+   "region": "WV"
+  },
+  "682": {
+   "country": "US",
+   "region": "TX"
+  },
+  "683": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "686": {
+   "country": "US",
+   "region": "VA"
+  },
+  "689": {
+   "country": "US",
+   "region": "FL"
+  },
+  "701": {
+   "country": "US",
+   "region": "ND"
+  },
+  "702": {
+   "country": "US",
+   "region": "NV"
+  },
+  "703": {
+   "country": "US",
+   "region": "VA"
+  },
+  "704": {
+   "country": "US",
+   "region": "NC"
+  },
+  "705": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "706": {
+   "country": "US",
+   "region": "GA"
+  },
+  "707": {
+   "country": "US",
+   "region": "CA"
+  },
+  "708": {
+   "country": "US",
+   "region": "IL"
+  },
+  "709": {
+   "country": "CA",
+   "region": "NL"
+  },
+  "712": {
+   "country": "US",
+   "region": "IA"
+  },
+  "713": {
+   "country": "US",
+   "region": "TX"
+  },
+  "714": {
+   "country": "US",
+   "region": "CA"
+  },
+  "715": {
+   "country": "US",
+   "region": "WI"
+  },
+  "716": {
+   "country": "US",
+   "region": "NY"
+  },
+  "717": {
+   "country": "US",
+   "region": "PA"
+  },
+  "718": {
+   "country": "US",
+   "region": "NY"
+  },
+  "719": {
+   "country": "US",
+   "region": "CO"
+  },
+  "720": {
+   "country": "US",
+   "region": "CO"
+  },
+  "724": {
+   "country": "US",
+   "region": "PA"
+  },
+  "725": {
+   "country": "US",
+   "region": "NV"
+  },
+  "726": {
+   "country": "US",
+   "region": "TX"
+  },
+  "727": {
+   "country": "US",
+   "region": "FL"
+  },
+  "728": {
+   "country": "US",
+   "region": "FL"
+  },
+  "730": {
+   "country": "US",
+   "region": "IL"
+  },
+  "731": {
+   "country": "US",
+   "region": "TN"
+  },
+  "732": {
+   "country": "US",
+   "region": "NJ"
+  },
+  "734": {
+   "country": "US",
+   "region": "MI"
+  },
+  "737": {
+   "country": "US",
+   "region": "TX"
+  },
+  "738": {
+   "country": "US",
+   "region": "CA"
+  },
+  "740": {
+   "country": "US",
+   "region": "OH"
+  },
+  "742": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "743": {
+   "country": "US",
+   "region": "NC"
+  },
+  "747": {
+   "country": "US",
+   "region": "CA"
+  },
+  "748": {
+   "country": "US",
+   "region": "CO"
+  },
+  "753": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "754": {
+   "country": "US",
+   "region": "FL"
+  },
+  "757": {
+   "country": "US",
+   "region": "VA"
+  },
+  "758": {
+   "country": "LC",
+   "region": "LC"
+  },
+  "760": {
+   "country": "US",
+   "region": "CA"
+  },
+  "762": {
+   "country": "US",
+   "region": "GA"
+  },
+  "763": {
+   "country": "US",
+   "region": "MN"
+  },
+  "765": {
+   "country": "US",
+   "region": "IN"
+  },
+  "769": {
+   "country": "US",
+   "region": "MS"
+  },
+  "770": {
+   "country": "US",
+   "region": "GA"
+  },
+  "771": {
+   "country": "US",
+   "region": "DC"
+  },
+  "772": {
+   "country": "US",
+   "region": "FL"
+  },
+  "773": {
+   "country": "US",
+   "region": "IL"
+  },
+  "774": {
+   "country": "US",
+   "region": "MA"
+  },
+  "775": {
+   "country": "US",
+   "region": "NV"
+  },
+  "778": {
+   "country": "CA",
+   "region": "BC"
+  },
+  "779": {
+   "country": "US",
+   "region": "IL"
+  },
+  "780": {
+   "country": "CA",
+   "region": "AB"
+  },
+  "781": {
+   "country": "US",
+   "region": "MA"
+  },
+  "782": {
+   "country": "CA",
+   "region": "NS"
+  },
+  "784": {
+   "country": "VC",
+   "region": "VC"
+  },
+  "785": {
+   "country": "US",
+   "region": "KS"
+  },
+  "786": {
+   "country": "US",
+   "region": "FL"
+  },
+  "787": {
+   "country": "PR",
+   "region": "PR"
+  },
+  "800": {
+   "country": "US",
+   "region": null
+  },
+  "801": {
+   "country": "US",
+   "region": "UT"
+  },
+  "802": {
+   "country": "US",
+   "region": "VT"
+  },
+  "803": {
+   "country": "US",
+   "region": "SC"
+  },
+  "804": {
+   "country": "US",
+   "region": "VA"
+  },
+  "805": {
+   "country": "US",
+   "region": "CA"
+  },
+  "806": {
+   "country": "US",
+   "region": "TX"
+  },
+  "807": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "808": {
+   "country": "US",
+   "region": "HI"
+  },
+  "809": {
+   "country": "DO",
+   "region": "DO"
+  },
+  "810": {
+   "country": "US",
+   "region": "MI"
+  },
+  "812": {
+   "country": "US",
+   "region": "IN"
+  },
+  "813": {
+   "country": "US",
+   "region": "FL"
+  },
+  "814": {
+   "country": "US",
+   "region": "PA"
+  },
+  "815": {
+   "country": "US",
+   "region": "IL"
+  },
+  "816": {
+   "country": "US",
+   "region": "MO"
+  },
+  "817": {
+   "country": "US",
+   "region": "TX"
+  },
+  "818": {
+   "country": "US",
+   "region": "CA"
+  },
+  "819": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "820": {
+   "country": "US",
+   "region": "CA"
+  },
+  "821": {
+   "country": "US",
+   "region": "SC"
+  },
+  "825": {
+   "country": "CA",
+   "region": "AB"
+  },
+  "826": {
+   "country": "US",
+   "region": "VA"
+  },
+  "828": {
+   "country": "US",
+   "region": "NC"
+  },
+  "829": {
+   "country": "DO",
+   "region": "DO"
+  },
+  "830": {
+   "country": "US",
+   "region": "TX"
+  },
+  "831": {
+   "country": "US",
+   "region": "CA"
+  },
+  "832": {
+   "country": "US",
+   "region": "TX"
+  },
+  "833": {
+   "country": "US",
+   "region": null
+  },
+  "835": {
+   "country": "US",
+   "region": "PA"
+  },
+  "838": {
+   "country": "US",
+   "region": "NY"
+  },
+  "839": {
+   "country": "US",
+   "region": "SC"
+  },
+  "840": {
+   "country": "US",
+   "region": "CA"
+  },
+  "843": {
+   "country": "US",
+   "region": "SC"
+  },
+  "844": {
+   "country": "US",
+   "region": null
+  },
+  "845": {
+   "country": "US",
+   "region": "NY"
+  },
+  "847": {
+   "country": "US",
+   "region": "IL"
+  },
+  "848": {
+   "country": "US",
+   "region": "NJ"
+  },
+  "849": {
+   "country": "DO",
+   "region": "DO"
+  },
+  "850": {
+   "country": "US",
+   "region": "FL"
+  },
+  "854": {
+   "country": "US",
+   "region": "SC"
+  },
+  "855": {
+   "country": "US",
+   "region": null
+  },
+  "856": {
+   "country": "US",
+   "region": "NJ"
+  },
+  "857": {
+   "country": "US",
+   "region": "MA"
+  },
+  "858": {
+   "country": "US",
+   "region": "CA"
+  },
+  "859": {
+   "country": "US",
+   "region": "KY"
+  },
+  "860": {
+   "country": "US",
+   "region": "CT"
+  },
+  "862": {
+   "country": "US",
+   "region": "NJ"
+  },
+  "863": {
+   "country": "US",
+   "region": "FL"
+  },
+  "864": {
+   "country": "US",
+   "region": "SC"
+  },
+  "865": {
+   "country": "US",
+   "region": "TN"
+  },
+  "866": {
+   "country": "US",
+   "region": null
+  },
+  "867": {
+   "country": "CA",
+   "region": "YT"
+  },
+  "868": {
+   "country": "TT",
+   "region": "TT"
+  },
+  "869": {
+   "country": "KN",
+   "region": "KN"
+  },
+  "870": {
+   "country": "US",
+   "region": "AR"
+  },
+  "872": {
+   "country": "US",
+   "region": "IL"
+  },
+  "873": {
+   "country": "CA",
+   "region": "QC"
+  },
+  "876": {
+   "country": "JM",
+   "region": "JM"
+  },
+  "877": {
+   "country": "US",
+   "region": null
+  },
+  "878": {
+   "country": "US",
+   "region": "PA"
+  },
+  "879": {
+   "country": "CA",
+   "region": "NL"
+  },
+  "888": {
+   "country": "US",
+   "region": null
+  },
+  "900": {
+   "country": "US",
+   "region": null
+  },
+  "901": {
+   "country": "US",
+   "region": "TN"
+  },
+  "902": {
+   "country": "CA",
+   "region": "NS"
+  },
+  "903": {
+   "country": "US",
+   "region": "TX"
+  },
+  "904": {
+   "country": "US",
+   "region": "FL"
+  },
+  "905": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "906": {
+   "country": "US",
+   "region": "MI"
+  },
+  "907": {
+   "country": "US",
+   "region": "AK"
+  },
+  "908": {
+   "country": "US",
+   "region": "NJ"
+  },
+  "909": {
+   "country": "US",
+   "region": "CA"
+  },
+  "910": {
+   "country": "US",
+   "region": "NC"
+  },
+  "912": {
+   "country": "US",
+   "region": "GA"
+  },
+  "913": {
+   "country": "US",
+   "region": "KS"
+  },
+  "914": {
+   "country": "US",
+   "region": "NY"
+  },
+  "915": {
+   "country": "US",
+   "region": "TX"
+  },
+  "916": {
+   "country": "US",
+   "region": "CA"
+  },
+  "917": {
+   "country": "US",
+   "region": "NY"
+  },
+  "918": {
+   "country": "US",
+   "region": "OK"
+  },
+  "919": {
+   "country": "US",
+   "region": "NC"
+  },
+  "920": {
+   "country": "US",
+   "region": "WI"
+  },
+  "925": {
+   "country": "US",
+   "region": "CA"
+  },
+  "928": {
+   "country": "US",
+   "region": "AZ"
+  },
+  "929": {
+   "country": "US",
+   "region": "NY"
+  },
+  "930": {
+   "country": "US",
+   "region": "IN"
+  },
+  "931": {
+   "country": "US",
+   "region": "TN"
+  },
+  "934": {
+   "country": "US",
+   "region": "NY"
+  },
+  "936": {
+   "country": "US",
+   "region": "TX"
+  },
+  "937": {
+   "country": "US",
+   "region": "OH"
+  },
+  "938": {
+   "country": "US",
+   "region": "AL"
+  },
+  "939": {
+   "country": "PR",
+   "region": "PR"
+  },
+  "940": {
+   "country": "US",
+   "region": "TX"
+  },
+  "941": {
+   "country": "US",
+   "region": "FL"
+  },
+  "942": {
+   "country": "CA",
+   "region": "ON"
+  },
+  "943": {
+   "country": "US",
+   "region": "GA"
+  },
+  "945": {
+   "country": "US",
+   "region": "TX"
+  },
+  "947": {
+   "country": "US",
+   "region": "MI"
+  },
+  "948": {
+   "country": "US",
+   "region": "VA"
+  },
+  "949": {
+   "country": "US",
+   "region": "CA"
+  },
+  "951": {
+   "country": "US",
+   "region": "CA"
+  },
+  "952": {
+   "country": "US",
+   "region": "MN"
+  },
+  "954": {
+   "country": "US",
+   "region": "FL"
+  },
+  "956": {
+   "country": "US",
+   "region": "TX"
+  },
+  "959": {
+   "country": "US",
+   "region": "CT"
+  },
+  "970": {
+   "country": "US",
+   "region": "CO"
+  },
+  "971": {
+   "country": "US",
+   "region": "OR"
+  },
+  "972": {
+   "country": "US",
+   "region": "TX"
+  },
+  "973": {
+   "country": "US",
+   "region": "NJ"
+  },
+  "975": {
+   "country": "US",
+   "region": "MO"
+  },
+  "978": {
+   "country": "US",
+   "region": "MA"
+  },
+  "979": {
+   "country": "US",
+   "region": "TX"
+  },
+  "980": {
+   "country": "US",
+   "region": "NC"
+  },
+  "983": {
+   "country": "US",
+   "region": "CO"
+  },
+  "984": {
+   "country": "US",
+   "region": "NC"
+  },
+  "985": {
+   "country": "US",
+   "region": "LA"
+  },
+  "986": {
+   "country": "US",
+   "region": "ID"
+  },
+  "989": {
+   "country": "US",
+   "region": "MI"
+  }
+ }
+}
